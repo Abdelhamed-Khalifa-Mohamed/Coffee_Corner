@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Corner | Specialty Coffee & Pickup</title>
+  <meta name="description" content="Coffee Corner — specialty coffee, handcrafted drinks and quick pickup ordering.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <!-- <div class="announce">
+    <span>☕ Freshly roasted every week</span>
+    <span class="announce-dot">•</span>
+    <span>Free pickup on orders over $20</span>
+    <span class="announce-dot">•</span>
+    <span>Open today 7:00 AM – 6:00 PM</span>
+  </div> -->
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#our-coffee" class="brand">
+
+        <!-- <span class="brand-mark">CC</span> Coffee Corner -->
+
+        <div class="nav-logo">
+          <div><img src="Gemini_Generated_Image_af6a5laf6a5laf6a.jpeg" style="width: 35px; border-radius: 50%;" alt="">
+          </div>
+          <p>
+            Coffee Corner
+          </p>
+        </div>
+
+
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#our-coffee">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+
+      <div class="controls">
+        <button class="theme-btn" id="themeToggle" aria-label="Switch to dark mode">☾ Dark</button>
+        <a href="#order" class="order-badge" id="orderBadge" aria-live="polite">$0.00 · 0</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="our-coffee">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Specialty coffee · Small batch</div>
+          <h1>Your daily ritual, <em>made better.</em></h1>
+          <p class="hero-copy">Beautiful coffee, warm atmosphere and a simple online pickup experience. We roast in
+            small batches and serve every cup with intention.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn">Explore the menu <span>→</span></a>
+            <a href="#story" class="text-link">Why Coffee Corner? <span>↗</span></a>
+          </div>
+          <div class="hero-mini-stats">
+            <div><strong>12kg</strong><span>small roast batches</span></div>
+            <div><strong>100%</strong><span>Arabica beans</span></div>
+            <div><strong>4.9/5</strong><span>guest rating</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&q=85"
+              alt="Freshly brewed coffee beside roasted coffee beans">
+            <div class="floating-card floating-rating">
+              <span class="rating-stars">★★★★★</span>
+              <strong>4.9 / 5</strong>
+              <small>from our guests</small>
+            </div>
+            <div class="floating-card floating-beans">
+              <span>✦</span>
+              <div><strong>Roasted weekly</strong><small>Peak freshness guaranteed</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container trust-row">
+        <span>DIRECT TRADE</span><span>SMALL BATCH</span><span>COMPOSTABLE PACKAGING</span><span>FRESH EVERY WEEK</span>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="kicker">Our menu</p>
+            <h2>Find your <em>perfect cup.</em></h2>
+          </div>
+          <p class="lead">From a bold espresso to a silky latte, every drink starts with carefully selected beans.</p>
+        </div>
+
+        <div class="menu-tools reveal">
+          <div class="search-wrap">
+            <span>⌕</span>
+            <input id="menuSearch" type="search" placeholder="Search drinks..." aria-label="Search drinks">
+          </div>
+          <div class="filters" id="menuFilters" role="group" aria-label="Menu categories">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+            <button class="filter-btn" data-filter="milk">Milk & Latte</button>
+            <button class="filter-btn" data-filter="noncoffee">No Coffee</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+        <p class="empty-menu" id="emptyMenu" hidden>No drinks match your search. Try another name or category.</p>
+      </div>
+    </section>
+
+    <section class="promo-strip">
+      <div class="container promo-inner">
+        <div class="promo-icon">☕</div>
+        <div><span class="promo-label">Coffee Corner pick</span><strong>Try the Caramel Sea-Salt
+            Latte</strong><small>Double espresso · caramel · steamed milk · sea salt</small></div>
+        <button class="btn btn-light" data-quick-add="latte">Add to order · $5.25</button>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-image reveal">
+          <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=1100&q=85"
+            alt="Roasted coffee beans in a cooling tray" loading="lazy">
+          <div class="image-badge"><strong>Since 2021</strong><span>made with care</span></div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="kicker">Our story</p>
+          <h2>Good coffee should feel <em>personal.</em></h2>
+          <p>We started Coffee Corner with one simple idea: make specialty coffee feel welcoming, not complicated.</p>
+          <p>Our beans are sourced from small farms, roasted in careful weekly batches and dialed in every morning. The
+            result is coffee that is expressive, balanced and consistently delicious.</p>
+          <div class="story-points">
+            <div><span>01</span>
+              <div><strong>Thoughtful sourcing</strong><small>Direct relationships with growers and transparent
+                  pricing.</small></div>
+            </div>
+            <div><span>02</span>
+              <div><strong>Fresh roasting</strong><small>Small batches, tested and adjusted for peak flavour.</small>
+              </div>
+            </div>
+            <div><span>03</span>
+              <div><strong>Less waste</strong><small>Compostable packaging and responsible daily operations.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <div>
+            <p class="kicker">More than coffee</p>
+            <h2>Something for <em>everyone.</em></h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="feature-icon">◒</span>
+            <h3>Matcha latte</h3>
+            <p>Ceremonial-grade Japanese matcha whisked fresh with your choice of milk.</p><span
+              class="feature-price">$5.00</span>
+          </article>
+          <article class="feature-card reveal"><span class="feature-icon">✦</span>
+            <h3>Dark hot chocolate</h3>
+            <p>70% dark chocolate, steamed milk and a tiny pinch of sea salt.</p><span
+              class="feature-price">$4.50</span>
+          </article>
+          <article class="feature-card reveal"><span class="feature-icon">☼</span>
+            <h3>Spiced chai</h3>
+            <p>Black tea, cardamom, cinnamon, ginger and clove — warm and aromatic.</p><span
+              class="feature-price">$4.75</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-header reveal">
+          <div>
+            <p class="kicker">Guest book</p>
+            <h2>Loved by our <em>community.</em></h2>
+          </div>
+          <div class="big-rating"><strong>4.9</strong><span>★★★★★</span><small>Average guest rating</small></div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“The latte is ridiculously smooth. The online pickup made my morning commute so much easier.”</p>
+            <div class="review-person"><span>SC</span>
+              <div><strong>Sam Carter</strong><small>Regular guest</small></div>
+            </div>
+          </article>
+          <article class="review-card featured-review reveal">
+            <div class="stars">★★★★★</div>
+            <p>“Beautiful place, great coffee and the staff actually remember what I order. That little detail matters.”
+            </p>
+            <div class="review-person"><span>AM</span>
+              <div><strong>Amira M.</strong><small>Neighbourhood guest</small></div>
+            </div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“The espresso has a proper crema and the seasonal drinks are always worth trying. Five stars.”</p>
+            <div class="review-person">
+              <span>JD</span>
+              <div><strong>James D.</strong><small>Coffee enthusiast</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="container">
+        <div class="order-intro reveal">
+          <p class="kicker">Pickup in a few clicks</p>
+          <h2>Build your <em>order.</em></h2>
+          <p class="lead">Choose your drinks, customize the size, pick a pickup time and get your receipt instantly.</p>
+        </div>
+
+        <div class="order-layout">
+          <form id="orderForm" novalidate class="order-form reveal">
+            <div class="form-card">
+              <div class="step-heading"><span>01</span>
+                <div>
+                  <h3>Your details</h3><small>Who should we prepare this for?</small>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field"><label for="customerName">Your name</label><input type="text" id="customerName"
+                    placeholder="e.g. Sam Carter" autocomplete="name" required></div>
+                <div class="field"><label for="pickupTime">Pickup time</label><select id="pickupTime">
+                    <option>ASAP · 10–15 min</option>
+                    <option>In 30 minutes</option>
+                    <option>In 45 minutes</option>
+                    <option>In 1 hour</option>
+                  </select></div>
+              </div>
+              <div class="field"><label for="customerNote">Order note <span>(optional)</span></label><input type="text"
+                  id="customerNote" placeholder="e.g. Extra hot, please"></div>
+            </div>
+
+            <div class="form-card">
+              <div class="step-heading"><span>02</span>
+                <div>
+                  <h3>Choose your drinks</h3><small>Select a drink, size and quantity.</small>
+                </div>
+              </div>
+              <div id="drinkRows"></div>
+            </div>
+
+            <div class="form-card">
+              <div class="step-heading"><span>03</span>
+                <div>
+                  <h3>Almost there</h3><small>Tell us how we're doing.</small>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field"><label for="rating">Rate our shop</label><select id="rating">
+                    <option value="5">★★★★★ · Outstanding</option>
+                    <option value="4">★★★★☆ · Very good</option>
+                    <option value="3">★★★☆☆ · Good</option>
+                    <option value="2">★★☆☆☆ · Fair</option>
+                    <option value="1">★☆☆☆☆ · Poor</option>
+                  </select></div>
+                <div class="field"><label for="payment">Payment</label><select id="payment">
+                    <option>Pay at pickup</option>
+                    <option>Card at pickup</option>
+                  </select></div>
+              </div>
+              <p class="error" id="formError" role="alert" hidden></p>
+              <div class="btn-row"><button type="submit" class="btn btn-wide">Place pickup order
+                  <span>→</span></button><button type="button" class="btn btn-outline" id="clearBtn">Clear</button>
+              </div>
+            </div>
+          </form>
+
+          <aside class="receipt reveal" id="receipt" aria-live="polite">
+            <div class="receipt-top">
+              <div><span class="receipt-label">Your order</span>
+                <h3>Order summary</h3>
+              </div><span class="receipt-icon">☕</span>
+            </div>
+            <div id="receiptBody">
+              <div class="receipt-empty"><span>＋</span>
+                <p>Your selected drinks will appear here.</p><small>Choose something delicious to get started.</small>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-copy reveal">
+          <p class="kicker">Come say hello</p>
+          <h2>Your new favourite <em>corner.</em></h2>
+          <p>Drop in for a quiet coffee, meet a friend or grab your order on the way to work.</p>
+          <div class="visit-details">
+            <div><span>⌖</span>
+              <div><strong>14 Marlowe Street</strong><small>Shoreditch, London E2 7QA</small></div>
+            </div>
+            <div><span>◷</span>
+              <div><strong>Open today</strong><small>Mon–Fri 7:00–18:00 · Sat 8:00–17:00 · Sun 9:00–16:00</small></div>
+            </div>
+            <div><span>✉</span>
+              <div><strong>hello@coffeecorner.example</strong><small>We usually reply within one business day.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-grid"></div>
+          <div class="map-pin">●</div>
+          <div class="map-label"><strong>Coffee Corner</strong><span>14 Marlowe Street</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="#top" class="footer-brand">Coffee Corner</a>
+        <p>Small-batch coffee, roasted weekly and served with care.</p>
+        <div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a><a href="#"
+            aria-label="TikTok">tk</a></div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="plain">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#order">Order now</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul class="plain">
+          <li>14 Marlowe Street</li>
+          <li>Shoreditch, London</li>
+          <li>hello@coffeecorner.example</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="plain">
+          <li>Mon–Fri · 7–18</li>
+          <li>Saturday · 8–17</li>
+          <li>Sunday · 9–16</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><small>© 2026 Coffee Corner · University web project</small><a href="#top">Back
+        to top ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span>
+    <div><strong id="toastTitle">Added to order</strong><small id="toastText">Your drink was added.</small></div>
+  </div>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
